@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:28:31.458299+09:00",
+  "generated_at": "2026-12-14T03:33:00.645063+09:00",
   "count": 1943,
   "horizon": "2027-03-19",
   "by_prefecture": {
@@ -15559,7 +15559,8 @@
       "organizer_name": "晴れる屋2 福岡店",
       "pv": 7,
       "tweeted_at": "2026-11-29T20:26:58.117405+09:00",
-      "collected_at": "2026-11-29T20:26:58.117731+09:00"
+      "collected_at": "2026-11-29T20:26:58.117731+09:00",
+      "gone_count": 1
     },
     {
       "id": "EOrjU",
@@ -34062,7 +34063,7 @@
       "address": "東京都千代田区外神田3丁目2-14 今井ビル 2F",
       "online": false,
       "fee": "2,000円",
-      "capacity": 96,
+      "capacity": 130,
       "prize": null,
       "format": "スタンダード",
       "kind": "自主大会",
