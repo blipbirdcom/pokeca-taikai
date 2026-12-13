@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:36:17.539471+09:00",
+  "generated_at": "2026-12-14T08:28:27.773697+09:00",
   "count": 1947,
   "horizon": "2027-03-19",
   "by_prefecture": {
@@ -36088,7 +36088,7 @@
       "address": "〒226-0002 神奈川県横浜市緑区東本郷６丁目１−２６",
       "online": false,
       "fee": "1,000円",
-      "capacity": 72,
+      "capacity": 88,
       "prize": null,
       "format": "その他",
       "kind": "自主大会",
