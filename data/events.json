@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:54:29.728630+09:00",
+  "generated_at": "2026-12-15T10:33:22.670504+09:00",
   "count": 1970,
   "horizon": "2027-03-20",
   "by_prefecture": {
@@ -828,7 +828,7 @@
     },
     {
       "id": "iJ5JU",
-      "title": "12/15【火】16:00~ハドウシーカーBOX争奪戦",
+      "title": "12/15【火】16:00~ストームエメラルダBOX争奪戦",
       "url": "https://tonamel.com/competition/iJ5JU",
       "date": "2026-12-15",
       "start_time": "16:00",
@@ -838,7 +838,7 @@
       "online": false,
       "fee": "800円",
       "capacity": 20,
-      "prize": "優勝：者:ハドウシーカー1BOX(シュリンク無)参加者9名以上じゃんけん賞(希望者のみ、最後まで…",
+      "prize": null,
       "format": "その他",
       "kind": "自主大会",
       "organizer_url": "https://tonamel.com/organization/lsQwi",
