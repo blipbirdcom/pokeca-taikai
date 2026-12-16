@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:27:18.636746+09:00",
+  "generated_at": "2026-12-17T05:27:36.332052+09:00",
   "count": 2012,
   "horizon": "2027-03-22",
   "by_prefecture": {
@@ -36121,7 +36121,7 @@
       "address": null,
       "online": false,
       "fee": "300円",
-      "capacity": 140,
+      "capacity": 70,
       "prize": null,
       "format": "その他",
       "kind": "ショップ主催",
