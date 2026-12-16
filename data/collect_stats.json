@@ -1,8 +1,16 @@
 {
   "tweets_total": 0,
   "tweets_from_organizers": 0,
-  "refresh_checked": 148,
+  "ポケカ以外として除外": 5,
+  "除外したタイトル": [
+    "12/29（火）トレカ-X-ポイントバトル！！",
+    "12/27（日）トレカ-X-ワンピースカード沖縄争奪戦3on3！",
+    "12/22（火）トレカ-X-ポイントバトル！！",
+    "12/20（日）トレカ-X-ポイントバトル！！",
+    "12/23（水）トレカ-X-ポイントバトル！！"
+  ],
+  "refresh_checked": 150,
   "refresh_changed": 0,
-  "refresh_gone": 1,
-  "events_total": 2042
+  "refresh_gone": 0,
+  "events_total": 2043
 }
