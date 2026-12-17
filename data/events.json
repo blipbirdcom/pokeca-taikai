@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:27:24.250404+09:00",
+  "generated_at": "2026-12-18T01:28:32.182914+09:00",
   "count": 2025,
   "horizon": "2027-03-23",
   "by_prefecture": {
@@ -28476,7 +28476,8 @@
       "organizer_name": "晴れる屋2千葉店",
       "pv": 7,
       "tweeted_at": "2026-11-29T15:40:05.931188+09:00",
-      "collected_at": "2026-11-29T15:40:05.931638+09:00"
+      "collected_at": "2026-11-29T15:40:05.931638+09:00",
+      "gone_count": 1
     },
     {
       "id": "5nwgt",
@@ -30852,7 +30853,8 @@
       "organizer_name": "晴れる屋2千葉店",
       "pv": 7,
       "tweeted_at": "2026-11-29T15:38:59.276901+09:00",
-      "collected_at": "2026-11-29T15:38:59.277336+09:00"
+      "collected_at": "2026-11-29T15:38:59.277336+09:00",
+      "gone_count": 1
     },
     {
       "id": "dQJIw",
@@ -36613,7 +36615,7 @@
     },
     {
       "id": "DIU7f",
-      "title": "モンK杯~新年最速BOX争奪戦!~",
+      "title": "モンK杯~新年地域最速BOX争奪戦~",
       "url": "https://tonamel.com/competition/DIU7f",
       "date": "2027-01-04",
       "start_time": "15:30",
