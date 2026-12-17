@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:28:32.182914+09:00",
+  "generated_at": "2026-12-18T02:27:02.714090+09:00",
   "count": 2025,
   "horizon": "2027-03-23",
   "by_prefecture": {
@@ -3763,7 +3763,7 @@
       "address": null,
       "online": false,
       "fee": "500円",
-      "capacity": 16,
+      "capacity": 17,
       "prize": null,
       "format": "スタンダード",
       "kind": "自主大会",
