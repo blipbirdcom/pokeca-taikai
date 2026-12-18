@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:27:10.588781+09:00",
+  "generated_at": "2026-12-19T07:34:57.119214+09:00",
   "count": 2096,
   "horizon": "2027-03-24",
   "by_prefecture": {
@@ -18395,8 +18395,8 @@
       "announced_by": null,
       "organizer_name": "かかみはら",
       "pv": 7,
-      "tweeted_at": "2026-12-19T07:23:50.660062+09:00",
-      "collected_at": "2026-12-19T07:23:50.671191+09:00"
+      "tweeted_at": "2026-12-19T07:26:41.303556+09:00",
+      "collected_at": "2026-12-19T07:26:41.346611+09:00"
     },
     {
       "id": "DMocB",
@@ -39821,6 +39821,31 @@
       "collected_at": "2026-12-10T21:37:37.954599+09:00"
     },
     {
+      "id": "MezeL",
+      "title": "ふらっとポケカ交流会",
+      "url": "https://tonamel.com/competition/MezeL",
+      "date": "2027-01-10",
+      "start_time": "14:30",
+      "prefecture": "東京都",
+      "venue": null,
+      "address": null,
+      "online": false,
+      "fee": "300円",
+      "capacity": 16,
+      "prize": null,
+      "format": "その他",
+      "kind": "ショップ主催",
+      "organizer_url": "https://tonamel.com/organization/w6gmi",
+      "summary": "※全席立ち席でのご案内となります。勝敗は関係なし！みんなでワイワイ楽しむ交流イベントです！【参加費】300円300円で全2回戦に参加でき、「最新弾2パック(※定価200円以内)」をお持ち帰りいただけます。【イベント内容】全2回戦イベント中、対戦と対戦の間にデッキ変更が可能です全勝した方はデッキリストのご提出をお願いしております。※パックは全2回戦に参加された方へ、イベント終了時にお渡しします。大会",
+      "source_tweet_url": null,
+      "organizer_handle": null,
+      "announced_by": null,
+      "organizer_name": "晴れる屋2新宿店",
+      "pv": 7,
+      "tweeted_at": "2026-12-18T12:26:39.048905+09:00",
+      "collected_at": "2026-12-18T12:26:39.049448+09:00"
+    },
+    {
       "id": "xEMRB",
       "title": "The トレカ公認　30th CELEBRATION スペシャルメダルグランプリ",
       "url": "https://tonamel.com/competition/xEMRB",
@@ -40069,31 +40094,6 @@
       "pv": 7,
       "tweeted_at": "2026-12-18T13:25:48.682763+09:00",
       "collected_at": "2026-12-18T13:25:48.684291+09:00"
-    },
-    {
-      "id": "MezeL",
-      "title": "ふらっとポケカ交流会",
-      "url": "https://tonamel.com/competition/MezeL",
-      "date": "2027-01-10",
-      "start_time": "18:30",
-      "prefecture": "東京都",
-      "venue": null,
-      "address": null,
-      "online": false,
-      "fee": "300円",
-      "capacity": 16,
-      "prize": null,
-      "format": "その他",
-      "kind": "ショップ主催",
-      "organizer_url": "https://tonamel.com/organization/w6gmi",
-      "summary": "※全席立ち席でのご案内となります。勝敗は関係なし！みんなでワイワイ楽しむ交流イベントです！【参加費】300円300円で全2回戦に参加でき、「最新弾2パック(※定価200円以内)」をお持ち帰りいただけます。【イベント内容】全2回戦イベント中、対戦と対戦の間にデッキ変更が可能です全勝した方はデッキリストのご提出をお願いしております。※パックは全2回戦に参加された方へ、イベント終了時にお渡しします。大会",
-      "source_tweet_url": null,
-      "organizer_handle": null,
-      "announced_by": null,
-      "organizer_name": "晴れる屋2新宿店",
-      "pv": 7,
-      "tweeted_at": "2026-12-18T12:26:39.048905+09:00",
-      "collected_at": "2026-12-18T12:26:39.049448+09:00"
     },
     {
       "id": "FFFwJ",
@@ -58093,7 +58093,7 @@
     "JgQAP": "2026-12-19",
     "JhygX": "2026-12-19",
     "JiyfP": "2026-12-19",
-    "JmLi2": "2026-12-13",
+    "JmLi2": "2026-12-19",
     "JrzC8": "2026-12-14",
     "Jt0v7": "2026-12-19",
     "K6oEr": "2026-12-19",
