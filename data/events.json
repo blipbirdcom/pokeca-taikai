@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:29:24.162849+09:00",
+  "generated_at": "2026-12-21T01:32:31.636631+09:00",
   "count": 2107,
   "horizon": "2027-03-26",
   "by_prefecture": {
@@ -27292,7 +27292,8 @@
       "pv": 7,
       "tweeted_at": "2026-12-06T03:40:23.661657+09:00",
       "collected_at": "2026-12-06T03:40:23.663543+09:00",
-      "prefecture_inferred": true
+      "prefecture_inferred": true,
+      "gone_count": 1
     },
     {
       "id": "sxikz",
