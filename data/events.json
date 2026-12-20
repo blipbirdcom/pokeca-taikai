@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:30:55.122348+09:00",
+  "generated_at": "2026-12-20T23:30:27.237819+09:00",
   "count": 2298,
   "horizon": "2027-03-25",
   "by_prefecture": {
@@ -3058,31 +3058,6 @@
       "collected_at": "2026-12-09T07:35:28.488160+09:00"
     },
     {
-      "id": "P4ib5",
-      "title": "ハレツーチャレンジャーバトル",
-      "url": "https://tonamel.com/competition/P4ib5",
-      "date": "2026-12-20",
-      "start_time": "15:00",
-      "prefecture": "埼玉県",
-      "venue": "晴れる屋2大宮店",
-      "address": "〒330-0802 埼玉県さいたま市大宮区宮町2-23 イーストゲート大宮ビル",
-      "online": false,
-      "fee": "1,000円",
-      "capacity": 24,
-      "prize": null,
-      "format": "スタンダード",
-      "kind": "ショップ主催",
-      "organizer_url": "https://tonamel.com/organization/QB6TF",
-      "summary": "【参加費】1,000円【大会形式】スイスドロー4回戦【賞品】4勝：晴れる屋2ポイント6,000 pt3勝：晴れる屋2ポイント1,000 pt参加賞：スタンダード環境のパック1パック参加賞はこちらでご用意させていただいたものとなります。変更はできません。※お渡しするパックは定価200円以内のものとなります。【スケジュール】チェックイン時間：10:00～チェックイン・参加受付締め切り時間：15：00定",
-      "source_tweet_url": null,
-      "organizer_handle": null,
-      "announced_by": null,
-      "organizer_name": "晴れる屋2 大宮店",
-      "pv": 7,
-      "tweeted_at": "2026-12-09T22:29:07.186788+09:00",
-      "collected_at": "2026-12-09T22:29:07.187159+09:00"
-    },
-    {
       "id": "gf2KB",
       "title": "【2612201500】Oceanトナメ 〜トウコ SAR〜",
       "url": "https://tonamel.com/competition/gf2KB",
@@ -3182,6 +3157,31 @@
       "tweeted_at": "2026-12-20T12:25:26.073465+09:00",
       "collected_at": "2026-12-20T12:25:26.085205+09:00",
       "gone_count": 1
+    },
+    {
+      "id": "P4ib5",
+      "title": "ハレツーチャレンジャーバトル",
+      "url": "https://tonamel.com/competition/P4ib5",
+      "date": "2026-12-20",
+      "start_time": "15:10",
+      "prefecture": "埼玉県",
+      "venue": "晴れる屋2大宮店",
+      "address": "〒330-0802 埼玉県さいたま市大宮区宮町2-23 イーストゲート大宮ビル",
+      "online": false,
+      "fee": "1,000円",
+      "capacity": 24,
+      "prize": null,
+      "format": "スタンダード",
+      "kind": "ショップ主催",
+      "organizer_url": "https://tonamel.com/organization/QB6TF",
+      "summary": "【参加費】1,000円【大会形式】スイスドロー4回戦【賞品】4勝：晴れる屋2ポイント6,000 pt3勝：晴れる屋2ポイント1,000 pt参加賞：スタンダード環境のパック1パック参加賞はこちらでご用意させていただいたものとなります。変更はできません。※お渡しするパックは定価200円以内のものとなります。【スケジュール】チェックイン時間：10:00～チェックイン・参加受付締め切り時間：15：00定",
+      "source_tweet_url": null,
+      "organizer_handle": null,
+      "announced_by": null,
+      "organizer_name": "晴れる屋2 大宮店",
+      "pv": 7,
+      "tweeted_at": "2026-12-09T22:29:07.186788+09:00",
+      "collected_at": "2026-12-09T22:29:07.187159+09:00"
     },
     {
       "id": "Mna8H",
@@ -56650,7 +56650,8 @@
       "organizer_name": "晴れる屋2立川店",
       "pv": 7,
       "tweeted_at": "2026-12-20T15:31:41.888528+09:00",
-      "collected_at": "2026-12-20T15:31:41.889145+09:00"
+      "collected_at": "2026-12-20T15:31:41.889145+09:00",
+      "gone_count": 1
     },
     {
       "id": "q6gz0",
@@ -56925,7 +56926,8 @@
       "organizer_name": "晴れる屋2立川店",
       "pv": 7,
       "tweeted_at": "2026-12-20T15:31:43.382823+09:00",
-      "collected_at": "2026-12-20T15:31:43.383429+09:00"
+      "collected_at": "2026-12-20T15:31:43.383429+09:00",
+      "gone_count": 1
     },
     {
       "id": "ip2bM",
